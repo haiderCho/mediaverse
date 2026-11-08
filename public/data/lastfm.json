@@ -911,18 +911,18 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3b34f6f1b339e9857fb276c318cb8b05.png"
     },
     {
+      "name": "Human",
+      "artist": "Hellyeah",
+      "album": "Unden!able",
+      "playcount": 383,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ef00e9e9a21dc16e8351c64d14ffd298.png"
+    },
+    {
       "name": "What I've Done",
       "artist": "Linkin Park",
       "album": "Minutes to Midnight",
       "playcount": 383,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/185a38ca7368d2c9ad9cb9ea95ae05f4.png"
-    },
-    {
-      "name": "Human",
-      "artist": "Hellyeah",
-      "album": "Unden!able",
-      "playcount": 382,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ef00e9e9a21dc16e8351c64d14ffd298.png"
     },
     {
       "name": "Send Me An Angel",
@@ -1794,7 +1794,7 @@
     },
     {
       "name": "Metallica",
-      "playcount": 7127,
+      "playcount": 7128,
       "imageUrl": "assets/music/artists/metallica.jpeg"
     },
     {
@@ -1904,7 +1904,7 @@
     },
     {
       "name": "Iron Maiden",
-      "playcount": 2377,
+      "playcount": 2378,
       "imageUrl": "assets/music/artists/iron_maiden.jpg"
     },
     {
@@ -1943,19 +1943,19 @@
       "imageUrl": "assets/music/artists/slipknot.jpg"
     },
     {
+      "name": "Nine Inch Nails",
+      "playcount": 1648,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+    },
+    {
       "name": "Hellyeah",
-      "playcount": 1630,
+      "playcount": 1631,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
       "name": "Motionless in White",
       "playcount": 1618,
       "imageUrl": "assets/music/artists/motionless_in_white.jpg"
-    },
-    {
-      "name": "Nine Inch Nails",
-      "playcount": 1605,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
       "name": "YOASOBI",
@@ -1969,12 +1969,12 @@
     },
     {
       "name": "Rob Zombie",
-      "playcount": 1502,
+      "playcount": 1506,
       "imageUrl": "assets/music/artists/rob_zombie.jpg"
     },
     {
       "name": "Marilyn Manson",
-      "playcount": 1456,
+      "playcount": 1466,
       "imageUrl": "assets/music/artists/marilyn_manson.jpg"
     },
     {
@@ -1994,7 +1994,7 @@
     },
     {
       "name": "Seether",
-      "playcount": 1327,
+      "playcount": 1330,
       "imageUrl": "assets/music/artists/seether.jpg"
     },
     {
@@ -2003,6 +2003,6 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     }
   ],
-  "fetchedAt": "2026-11-01T04:59:28.163Z",
+  "fetchedAt": "2026-11-08T05:04:20.728Z",
   "username": "NafizHC"
 }

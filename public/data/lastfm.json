@@ -333,7 +333,7 @@
       "name": "Chop Suey!",
       "artist": "System of a Down",
       "album": "Chop Suey!",
-      "playcount": 447,
+      "playcount": 448,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d719d1b09505d047ff77d1992d5341c1.png"
     },
     {
@@ -348,7 +348,7 @@
       "artist": "System of a Down",
       "album": "Hypnotize",
       "playcount": 442,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5ae5c1ba55298b5831c42d93fba06f2d.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d06ae6a7202c2ef0d01be1710d811e16.png"
     },
     {
       "name": "Hok kolorob",
@@ -1027,7 +1027,7 @@
       "artist": "System of a Down",
       "album": "Hypnotize",
       "playcount": 367,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5ae5c1ba55298b5831c42d93fba06f2d.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d06ae6a7202c2ef0d01be1710d811e16.png"
     },
     {
       "name": "Dreamer",
@@ -1247,6 +1247,13 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/84dd0944c5fe4d0e9b533ea1039a70aa.png"
     },
     {
+      "name": "Dragula",
+      "artist": "Rob Zombie",
+      "album": "Hellbilly Deluxe",
+      "playcount": 344,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0f0fc5a8edeccd6c1e329a7db3e8ba1.png"
+    },
+    {
       "name": "Chalk Outline",
       "artist": "Three Days Grace",
       "album": "Transit of Venus",
@@ -1268,18 +1275,18 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/17698a7501dde41c520f71ccf1ae6f19.png"
     },
     {
-      "name": "Dragula",
-      "artist": "Rob Zombie",
-      "album": "Hellbilly Deluxe",
-      "playcount": 343,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0f0fc5a8edeccd6c1e329a7db3e8ba1.png"
-    },
-    {
       "name": "Ghost Ship Of Cannibal Rats",
       "artist": "Billy Talent",
       "album": "Afraid of Heights",
       "playcount": 341,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/246070fcbcd201c4e4e0ad201e81d24f.png"
+    },
+    {
+      "name": "Watch You Bleed",
+      "artist": "Five Finger Death Punch",
+      "album": "The Wrong Side of Heaven and the Righteous Side of Hell, Volume 1",
+      "playcount": 341,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/42e9eac0dcff42dbb492c71fde5c74d4.png"
     },
     {
       "name": "Boulevard of Broken Dreams",
@@ -1294,13 +1301,6 @@
       "album": "Biborton",
       "playcount": 340,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8f4df50132db45dcc550f88513ed2de7.png"
-    },
-    {
-      "name": "Watch You Bleed",
-      "artist": "Five Finger Death Punch",
-      "album": "The Wrong Side of Heaven and the Righteous Side of Hell, Volume 1",
-      "playcount": 340,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/42e9eac0dcff42dbb492c71fde5c74d4.png"
     },
     {
       "name": "Sound of Madness",
@@ -1453,7 +1453,7 @@
       "name": "Holy Diver",
       "artist": "Dio",
       "album": "Holy Diver",
-      "playcount": 326,
+      "playcount": 327,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fc2c9efb0c4b26081546c069d3b2ee21.png"
     },
     {
@@ -1657,7 +1657,14 @@
       "artist": "Guns N' Roses",
       "album": "Appetite for Destruction",
       "playcount": 314,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/52bb8e7d38d9af89e279e6f903b6881a.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f22963b7e2d43df1a664909acb83cb85.png"
+    },
+    {
+      "name": "Rainbow in the Dark",
+      "artist": "Dio",
+      "album": "Holy Diver",
+      "playcount": 313,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fc2c9efb0c4b26081546c069d3b2ee21.png"
     },
     {
       "name": "My December",
@@ -1672,13 +1679,6 @@
       "album": "Biborton",
       "playcount": 312,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8f4df50132db45dcc550f88513ed2de7.png"
-    },
-    {
-      "name": "Rainbow in the Dark",
-      "artist": "Dio",
-      "album": "Holy Diver",
-      "playcount": 312,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fc2c9efb0c4b26081546c069d3b2ee21.png"
     },
     {
       "name": "Violent Pornography",
@@ -1759,7 +1759,7 @@
     },
     {
       "name": "Five Finger Death Punch",
-      "playcount": 11209,
+      "playcount": 11211,
       "imageUrl": "assets/music/artists/five_finger_death_punch.jpeg"
     },
     {
@@ -1769,7 +1769,7 @@
     },
     {
       "name": "Disturbed",
-      "playcount": 9581,
+      "playcount": 9582,
       "imageUrl": "assets/music/artists/disturbed.jpeg"
     },
     {
@@ -1804,12 +1804,12 @@
     },
     {
       "name": "Eminem",
-      "playcount": 6938,
+      "playcount": 6940,
       "imageUrl": "assets/music/artists/eminem.jpeg"
     },
     {
       "name": "System of a Down",
-      "playcount": 6791,
+      "playcount": 6806,
       "imageUrl": "assets/music/artists/system_of_a_down.jpeg"
     },
     {
@@ -1829,7 +1829,7 @@
     },
     {
       "name": "Shironamhin",
-      "playcount": 4626,
+      "playcount": 4627,
       "imageUrl": "assets/music/artists/shironamhin.jpeg"
     },
     {
@@ -1874,7 +1874,7 @@
     },
     {
       "name": "Nemesis",
-      "playcount": 2718,
+      "playcount": 2719,
       "imageUrl": "assets/music/artists/nemesis.jpg"
     },
     {
@@ -1904,7 +1904,7 @@
     },
     {
       "name": "Iron Maiden",
-      "playcount": 2378,
+      "playcount": 2386,
       "imageUrl": "assets/music/artists/iron_maiden.jpg"
     },
     {
@@ -1944,7 +1944,7 @@
     },
     {
       "name": "Nine Inch Nails",
-      "playcount": 1648,
+      "playcount": 1665,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
@@ -1969,7 +1969,7 @@
     },
     {
       "name": "Rob Zombie",
-      "playcount": 1506,
+      "playcount": 1509,
       "imageUrl": "assets/music/artists/rob_zombie.jpg"
     },
     {
@@ -2003,6 +2003,6 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     }
   ],
-  "fetchedAt": "2026-11-08T05:04:20.728Z",
+  "fetchedAt": "2026-11-15T05:28:53.645Z",
   "username": "NafizHC"
 }

@@ -348,7 +348,7 @@
       "artist": "System of a Down",
       "album": "Hypnotize",
       "playcount": 442,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d06ae6a7202c2ef0d01be1710d811e16.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5ae5c1ba55298b5831c42d93fba06f2d.png"
     },
     {
       "name": "Hok kolorob",
@@ -1027,7 +1027,7 @@
       "artist": "System of a Down",
       "album": "Hypnotize",
       "playcount": 367,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d06ae6a7202c2ef0d01be1710d811e16.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5ae5c1ba55298b5831c42d93fba06f2d.png"
     },
     {
       "name": "Dreamer",
@@ -1443,11 +1443,11 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/bf1ee2653fc79d3c8e2f4964be2494be.png"
     },
     {
-      "name": "もしも命が描けたら",
+      "name": "もしも命が描け���ら",
       "artist": "YOASOBI",
-      "album": "THE BOOK 2",
+      "album": "Unknown Album",
       "playcount": 328,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4bd5d7e26c626c75a70498698a62a9e5.png"
+      "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
       "name": "Holy Diver",
@@ -1657,7 +1657,7 @@
       "artist": "Guns N' Roses",
       "album": "Appetite for Destruction",
       "playcount": 314,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f22963b7e2d43df1a664909acb83cb85.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/52bb8e7d38d9af89e279e6f903b6881a.png"
     },
     {
       "name": "Rainbow in the Dark",
@@ -2003,6 +2003,6 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     }
   ],
-  "fetchedAt": "2026-11-15T05:28:53.645Z",
+  "fetchedAt": "2026-11-22T05:42:56.788Z",
   "username": "NafizHC"
 }

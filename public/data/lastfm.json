@@ -988,6 +988,13 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3f426c9970df50f6eeeace38e6d9d33a.png"
     },
     {
+      "name": "Nobody",
+      "artist": "Avenged Sevenfold",
+      "album": "Life Is But A Dream...",
+      "playcount": 371,
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/63c6699e852b3d03f06b8567809b0324.png"
+    },
+    {
       "name": "Civil War",
       "artist": "Guns N' Roses",
       "album": "Use Your Illusion II",
@@ -1000,13 +1007,6 @@
       "album": "Life Starts Now",
       "playcount": 371,
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c59bab1a342e46ba96013a3c26ca8302.png"
-    },
-    {
-      "name": "Nobody",
-      "artist": "Avenged Sevenfold",
-      "album": "Life Is But A Dream...",
-      "playcount": 370,
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/63c6699e852b3d03f06b8567809b0324.png"
     },
     {
       "name": "Breaking the Habit",
@@ -1443,11 +1443,11 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/bf1ee2653fc79d3c8e2f4964be2494be.png"
     },
     {
-      "name": "もしも命が描け���ら",
+      "name": "もしも命が描けたら",
       "artist": "YOASOBI",
-      "album": "Unknown Album",
+      "album": "THE BOOK 2",
       "playcount": 328,
-      "imageUrl": "https://lastfm.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4bd5d7e26c626c75a70498698a62a9e5.png"
     },
     {
       "name": "Holy Diver",
@@ -1754,12 +1754,12 @@
   "artists": [
     {
       "name": "Aurthohin",
-      "playcount": 15924,
+      "playcount": 15925,
       "imageUrl": "assets/music/artists/aurthohin.jpeg"
     },
     {
       "name": "Five Finger Death Punch",
-      "playcount": 11211,
+      "playcount": 11214,
       "imageUrl": "assets/music/artists/five_finger_death_punch.jpeg"
     },
     {
@@ -1774,17 +1774,17 @@
     },
     {
       "name": "Avenged Sevenfold",
-      "playcount": 9209,
+      "playcount": 9212,
       "imageUrl": "assets/music/artists/avenged_sevenfold.jpeg"
     },
     {
       "name": "Three Days Grace",
-      "playcount": 9120,
+      "playcount": 9121,
       "imageUrl": "assets/music/artists/three_days_grace.jpeg"
     },
     {
       "name": "Sabaton",
-      "playcount": 8930,
+      "playcount": 8931,
       "imageUrl": "assets/music/artists/sabaton.jpg"
     },
     {
@@ -1819,7 +1819,7 @@
     },
     {
       "name": "Breaking Benjamin",
-      "playcount": 5133,
+      "playcount": 5134,
       "imageUrl": "assets/music/artists/breaking_benjamin.jpeg"
     },
     {
@@ -1839,7 +1839,7 @@
     },
     {
       "name": "Alec Benjamin",
-      "playcount": 3538,
+      "playcount": 3539,
       "imageUrl": "assets/music/artists/alec_benjamin.jpeg"
     },
     {
@@ -1874,7 +1874,7 @@
     },
     {
       "name": "Nemesis",
-      "playcount": 2719,
+      "playcount": 2720,
       "imageUrl": "assets/music/artists/nemesis.jpg"
     },
     {
@@ -1904,7 +1904,7 @@
     },
     {
       "name": "Iron Maiden",
-      "playcount": 2386,
+      "playcount": 2387,
       "imageUrl": "assets/music/artists/iron_maiden.jpg"
     },
     {
@@ -2003,6 +2003,6 @@
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     }
   ],
-  "fetchedAt": "2026-11-22T05:42:56.788Z",
+  "fetchedAt": "2026-11-29T06:16:30.697Z",
   "username": "NafizHC"
 }

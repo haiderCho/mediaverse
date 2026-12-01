@@ -23,7 +23,7 @@
         },
         {
           "name": "Shounen",
-          "count": 483
+          "count": 484
         },
         {
           "name": "Adventure",
@@ -149,33 +149,33 @@
       }
     },
     "manga": {
-      "total": 664,
-      "completed": 490,
+      "total": 679,
+      "completed": 501,
       "meanScore": "7.66",
       "statExtra": {
         "label": "Chapters Read",
-        "value": "102,794"
+        "value": "104,902"
       },
       "topGenres": [
         {
           "name": "Action",
-          "count": 338
+          "count": 344
         },
         {
           "name": "Shounen",
-          "count": 264
+          "count": 273
         },
         {
           "name": "Fantasy",
-          "count": 202
+          "count": 207
         },
         {
           "name": "Comedy",
-          "count": 198
+          "count": 202
         },
         {
           "name": "Seinen",
-          "count": 197
+          "count": 201
         }
       ],
       "topStudios": [],
@@ -204,7 +204,7 @@
       "formats": [
         {
           "name": "MANGA",
-          "count": 657
+          "count": 672
         },
         {
           "name": "NOVEL",
@@ -212,28 +212,28 @@
         }
       ],
       "details": {
-        "watching": 150,
+        "watching": 153,
         "onHold": 0,
         "dropped": 12,
-        "planTo": 12
+        "planTo": 13
       }
     },
     "manhwa": {
-      "total": 675,
-      "completed": 178,
+      "total": 682,
+      "completed": 179,
       "meanScore": "6.30",
       "statExtra": {
         "label": "Chapters Read",
-        "value": "60,886"
+        "value": "61,509"
       },
       "topGenres": [
         {
           "name": "Action",
-          "count": 617
+          "count": 620
         },
         {
           "name": "Fantasy",
-          "count": 531
+          "count": 536
         },
         {
           "name": "Martial Arts",
@@ -274,14 +274,14 @@
       "formats": [
         {
           "name": "MANHWA",
-          "count": 675
+          "count": 682
         }
       ],
       "details": {
-        "watching": 487,
+        "watching": 492,
         "onHold": 0,
         "dropped": 8,
-        "planTo": 2
+        "planTo": 3
       }
     },
     "manhua": {
@@ -352,5 +352,5 @@
     }
   },
   "username": "NafizHC",
-  "fetchedAt": "2026-11-01T03:09:36.923Z"
+  "fetchedAt": "2026-12-01T12:58:13.366Z"
 }
